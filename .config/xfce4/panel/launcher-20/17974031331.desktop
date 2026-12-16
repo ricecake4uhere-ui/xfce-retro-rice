@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Music Widget
+Comment=Toggle the now-playing widget
+Exec=__HOME__/.config/conky/music-widget.sh
+Icon=multimedia-audio-player
+Terminal=false
+Categories=AudioVideo;

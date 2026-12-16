@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<channel name="xfce4-terminal" version="1.0">
+  <property name="background-mode" type="string" value="TERMINAL_BACKGROUND_TRANSPARENT"/>
+  <property name="background-darkness" type="double" value="1"/>
+  <property name="color-background" type="string" value="#fff4c3"/>
+  <property name="color-cursor" type="string" value="#8a5cd0"/>
+  <property name="color-palette" type="string" value="#1a1620;#b03a38;#4d6b2a;#8f6a00;#3b4fb0;#6a3cb0;#1f7a76;#6b5f73;#4a4050;#d0504e;#5f8a30;#a8820a;#5566d0;#8a5cd0;#2e9a95;#3a3340"/>
+  <property name="font-name" type="string" value="GohuFont 11 Nerd Font Mono Medium 12"/>
+  <property name="misc-always-show-tabs" type="bool" value="false"/>
+  <property name="misc-bell" type="bool" value="false"/>
+  <property name="misc-borders-default" type="bool" value="true"/>
+  <property name="misc-menubar-default" type="bool" value="true"/>
+  <property name="color-foreground" type="string" value="#1a1620"/>
+  <property name="color-background-vary" type="bool" value="false"/>
+  <property name="color-cursor-foreground" type="string" value=""/>
+  <property name="color-cursor-use-default" type="bool" value="true"/>
+  <property name="color-selection" type="string" value="#fff4c3"/>
+  <property name="color-selection-background" type="string" value="#8a5cd0"/>
+  <property name="color-selection-use-default" type="bool" value="true"/>
+  <property name="color-bold" type="string" value=""/>
+  <property name="color-bold-use-default" type="bool" value="true"/>
+  <property name="color-bold-is-bright" type="bool" value="true"/>
+  <property name="color-use-theme" type="bool" value="false"/>
+  <property name="tab-activity-color" type="string" value="#aa0000"/>
+</channel>
